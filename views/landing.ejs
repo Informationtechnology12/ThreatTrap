@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThreatTrap - Cyber Security Platform</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    body{
+        background:#0f172a;
+        color:white;
+        font-family:Arial, sans-serif;
+    }
+
+    .navbar{
+        background:#111827;
+    }
+
+    .hero{
+        min-height:90vh;
+        display:flex;
+        align-items:center;
+    }
+
+    .hero-icon{
+    font-size:150px;
+    filter: drop-shadow(0 0 20px #06b6d4);
+}
+
+    .hero-title{
+        font-size:4rem;
+        font-weight:bold;
+    }
+
+    .hero-subtitle{
+        color:#06b6d4;
+    }
+
+    .feature-card{
+        background:#1e293b;
+        border:none;
+        color:white;
+        height:100%;
+        transition:0.3s;
+    }
+
+    .feature-card:hover{
+        transform:translateY(-5px);
+    }
+
+    .stats-card{
+        background:#1e293b;
+        color:white;
+        border:none;
+    }
+
+    footer{
+        background:#111827;
+        padding:30px;
+        text-align:center;
+        margin-top:60px;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+
+    <a class="navbar-brand fw-bold" href="/">
+        🛡 ThreatTrap
+    </a>
+
+    <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+
+        <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" href="#features">Features</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#stats">Stats</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="/login">Login</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="container">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-6">
+
+            <h1 class="hero-title">
+                ThreatTrap
+            </h1>
+
+            <h3 class="hero-subtitle">
+                AI Powered Honeypot Monitoring Platform
+            </h3>
+
+            <p class="mt-4">
+                Monitor, detect and analyze suspicious login attempts
+                using real-time threat monitoring and analytics.
+            </p>
+
+            <a href="/login" class="btn btn-info btn-lg mt-3">
+                Get Started
+            </a>
+
+        </div>
+
+        <div class="col-md-6 text-center">
+
+            <div class="hero-icon">
+                🛡️
+                </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<section id="features" class="py-5">
+
+<div class="container">
+
+    <h2 class="text-center mb-5">
+        Features
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card feature-card p-4">
+                <h4>🛡 Threat Detection</h4>
+                <p>Detect suspicious login activity.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-4">
+                <h4>📊 Analytics Dashboard</h4>
+                <p>Visualize attack data and risks.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-4">
+                <h4>🌐 IP Monitoring</h4>
+                <p>Track attacker IP addresses.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-4">
+                <h4>⚠ Risk Classification</h4>
+                <p>HIGH and LOW risk detection.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-4">
+                <h4>📥 CSV Export</h4>
+                <p>Export logs for analysis.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card p-4">
+                <h4>🔍 Search Logs</h4>
+                <p>Search attacks by username or IP.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<section id="stats" class="py-5">
+<div class="container">
+
+    <h2 class="text-center mb-5">
+        Statistics
+    </h2>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card stats-card text-center p-4">
+                <h1 class="text-info">500+</h1>
+                <p>Attempts Logged</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card stats-card text-center p-4">
+                <h1 class="text-danger">50+</h1>
+                <p>Threats Detected</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card stats-card text-center p-4">
+                <h1 class="text-success">24/7</h1>
+                <p>Monitoring</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h4>ThreatTrap</h4>
+
+<p>
+    Honeypot Monitoring Platform
+</p>
+
+<p>
+    Built with Node.js, MongoDB, Bootstrap and Chart.js
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
